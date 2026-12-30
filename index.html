@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-light="night">
+<head>
+<meta charset="utf-8">
+<title>Stella liquid chrome</title>
+<meta name="claude:search" content="Interactive type poster that writes any word in dripping liquid chrome, drawn live in code. Type a word, choose one of six letterforms from blackletter to cyber sigil, ten colour templates, a dark or a light room, visual effects and sounds. Drag to pull the metal, tap to ripple it.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Any word in liquid chrome, drawn live. Change the letterform, the colour, the effects and the sound. Drag to pull the metal.">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sheet" role="img" aria-labelledby="title"></canvas>
+
+<main class="poster">
+  <h1 class="said" id="title">Stella, liquid chrome</h1>
+  <div class="name">
+    <input id="word" value="STELLA" maxlength="16" aria-label="The word on the poster" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done">
+    <p aria-hidden="true">Liquid<br>Chrome</p>
+  </div>
+  <p class="year" aria-label="2026">20<br>26</p>
+
+  <div class="stage" id="stage"></div>
+
+  <button type="button" class="specimen" id="specimen"><span>Specimen</span></button>
+
+  <p class="readout" role="status"><span id="form">Form 01</span><br> <span id="shader">Shader 01</span></p>
+
+  <div class="words" id="words">
+    <div class="row main on" id="main" role="group" aria-label="Change the poster">
+      <button type="button" data-row="word" aria-expanded="false">Word</button><i></i>
+      <button type="button" data-row="type" aria-expanded="false">Type</button><i></i>
+      <button type="button" data-row="color" aria-expanded="false">Color</button><i></i>
+      <button type="button" id="light" aria-pressed="false">Light</button><i></i>
+      <button type="button" data-row="vfx" aria-expanded="false" aria-label="Visual effects">VFX</button><i></i>
+      <button type="button" data-row="sfx" aria-expanded="false" aria-label="Sound">SFX</button>
+    </div>
+  </div>
+
+  <p class="finish">Mirror<br> <span id="metal">Mercury</span></p>
+</main>
+
+<script src="js/letters.js"></script>
+<script src="js/gothic.js"></script>
+<script src="js/alphabet.js"></script>
+<script src="js/hand.js"></script>
+<script src="js/field.js"></script>
+<script src="js/colors.js"></script>
+<script src="js/shaders.js"></script>
+<script src="js/mercury.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/options.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+/* Archivo, expanded, cut down to capitals, figures and signs, with six ornaments added.
+   SIL Open Font License 1.1, Copyright The Archivo Project Authors
+   (github.com/Omnibus-Type/Archivo). */
+@font-face {
+  font-family: "Stella Label";
+  src: url(data:font/woff2;base64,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) format("woff2");
+}
+
+:root {
+  --ink: #d9d9d7;
+  --sheet: #0d0d0d;
+  --size: clamp(12px, 1.5vmin, 15px);
+  --edge: clamp(22px, 5.2vmin, 60px);
+  --top: max(var(--edge), env(safe-area-inset-top));
+  --foot: max(calc(var(--edge) * .8), env(safe-area-inset-bottom));
+  --left: max(var(--edge), env(safe-area-inset-left));
+  --right: max(var(--edge), env(safe-area-inset-right));
+  --dim: .4;
+  --soft: .58;
+}
+:root[data-light=day] { --soft: .7; }
+
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--sheet); }
+body {
+  color: var(--ink);
+  font: 400 var(--size)/1.72 "Stella Label", "Archivo", "Helvetica Neue", Arial, sans-serif;
+  text-transform: uppercase;
+  -webkit-font-smoothing: antialiased;
+  -webkit-user-select: none; user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button, input { all: unset; box-sizing: border-box; pointer-events: auto; touch-action: manipulation; }
+button { cursor: pointer; }
+.said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+#sheet { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+#sheet.metal { cursor: grab; }
+#sheet.pulled { cursor: grabbing; }
+
+/* ---- the labels, where the poster has them */
+.poster { position: fixed; inset: 0; pointer-events: none; }
+.poster > * { position: absolute; }
+.name, .year { top: calc(var(--top) - .45em); letter-spacing: .34em; }
+.name { left: var(--left); }
+.year { right: var(--right); margin-right: -.34em; }
+.readout, .finish { bottom: calc(var(--foot) - .45em); letter-spacing: .16em; }
+.readout { left: var(--left); }
+.finish { right: var(--right); margin-right: -.16em; text-align: right; }
+
+/* the first line of the name is where the word is typed. A phone zooms into any field
+   with small type, so this one is set at 16px and drawn smaller: main.js gives the scale */
+.name { padding-top: 1.72em; }
+.name p { transition: opacity .35s; }
+#word {
+  position: absolute; left: 0; top: 0; width: 23em; max-width: calc((100vw - var(--left) - var(--right)) * 16 / 12 - 3.5em); height: 1.72em;
+  font-size: 16px; line-height: 1.72; letter-spacing: inherit; text-transform: uppercase; white-space: nowrap;
+  -webkit-user-select: text; user-select: text; cursor: text; transform: scale(var(--fit, .75)); transform-origin: 0 0;
+}
+#word::before { content: none; }
+#word::selection { background: var(--ink); color: var(--sheet); }
+#word::placeholder { color: inherit; opacity: var(--dim); }
+/* while it is typed the lines below it make room for a rule and six ornaments */
+.typing .name p { opacity: 0; }
+.name .row { position: absolute; left: 0; top: 2.2em; width: 18em; letter-spacing: 0; }
+.name .row::before, .name .row::after { content: ""; position: absolute; inset: 0 0 auto; height: 1px; background: currentColor; opacity: var(--dim); }
+.name .row::after { opacity: 1; scale: var(--full, 0) 1; transform-origin: 0 0; transition: scale .4s cubic-bezier(.2, .8, .2, 1); }
+.name .row button { height: 46px; padding: 0; font-size: 1.35em; letter-spacing: 0; opacity: var(--soft); }
+.name .row button::before { content: none; }
+.name .row button:is(:active, :focus-visible) { opacity: 1; }
+@media (hover: hover) { .name .row button:hover { opacity: 1; } }
+
+.stage { inset: calc(var(--top) * .55) calc(var(--right) + 1.2em) calc(var(--foot) + 6em); }
+
+/* a small cross above it: another drawing. With a row of choices open it turns and leads back */
+.specimen { left: 50%; bottom: calc(var(--foot) + 3.45em); translate: -50%; padding: 2.1em 1.3em 1.3em 1.8em; letter-spacing: .5em; line-height: 1; white-space: nowrap; }
+.specimen::before {
+  content: ""; position: absolute; left: 50%; top: .55em; width: 9px; height: 9px; translate: -50%; transition: rotate .5s cubic-bezier(.2, .8, .2, 1), scale .5s cubic-bezier(.2, .8, .2, 1);
+  background: linear-gradient(currentColor, currentColor) 50% / 1px 100% no-repeat, linear-gradient(currentColor, currentColor) 50% / 100% 1px no-repeat;
+}
+.choosing .specimen::before { rotate: 45deg; scale: 1.35; }
+
+/* ---- the words that work. Each opens its choices in the same line */
+.words { left: 50%; bottom: calc(var(--foot) - 1.15em); translate: -50%; display: grid; width: 47em; }
+.row { grid-area: 1 / 1; display: flex; align-items: center; opacity: 0; visibility: hidden; transition: opacity .25s, visibility 0s .25s; }
+.row.on { opacity: 1; visibility: visible; transition: opacity .4s .12s; }
+.row button {
+  position: relative; flex: 1 1 0; height: 48px;
+  display: grid; place-items: center; padding-left: .16em;
+  letter-spacing: .16em; transition: opacity .35s;
+}
+.row i { flex: none; width: 8px; height: 8px; rotate: 14deg; transition: opacity .35s; background: currentColor; clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); }
+/* the rule over the words is one line; the part above a word stays lit when the rest steps back */
+.words::before { content: ""; position: absolute; inset: 0 0 auto; height: 1px; background: currentColor; transition: opacity .35s; }
+.row button::before { content: ""; position: absolute; inset: 0 -8px auto; height: 1px; background: currentColor; opacity: 0; scale: .4 1; transition: opacity .35s, scale .5s cubic-bezier(.2, .8, .2, 1); }
+.row button:first-child::before { left: 0; }
+.row button:last-child::before { right: 0; }
+
+.row button:is(:active, :focus-visible, [aria-pressed=true]:not(#light), [aria-expanded=true])::before { opacity: 1; scale: 1 1; }
+.words:has(.main.on button:is(:active, :focus-visible))::before,
+.main.on:has(button:is(:active, :focus-visible)) :is(i, button:not(:active, :focus-visible)) { opacity: var(--dim); }
+@media (hover: hover) {
+  .row button:hover::before { opacity: 1; scale: 1 1; }
+  .words:has(.main.on button:hover)::before,
+  .main.on:has(button:hover) :is(i, button:not(:hover, :focus-visible)) { opacity: var(--dim); }
+}
+/* choices: what is chosen is lit */
+.choosing .words::before { opacity: var(--dim); }
+:is(.type, .vfx, .sfx) :is(i, button:not([aria-pressed=true], :active, :focus-visible)) { opacity: var(--soft); }
+@media (hover: hover) { :is(.type, .vfx, .sfx) button:not([aria-pressed=true]):hover { opacity: 1; } }
+.typing .row.main :is(i, button:not([aria-expanded=true], :active, :focus-visible)) { opacity: var(--soft); }
+@media (hover: hover) { .typing .row.main button:not([aria-expanded=true]):hover { opacity: 1; } }
+.row button:focus-visible { outline: 1px solid currentColor; outline-offset: -5px; }
+.specimen:focus-visible { outline: 1px solid currentColor; outline-offset: -4px; }
+
+/* ten beads of metal */
+.row.color i { display: none; }
+.row.color button { padding: 0; }
+.row.color button::before { inset: 0 0 auto; }
+.row.color button::after { content: ""; width: 17px; height: 17px; border-radius: 50%; background: var(--night); box-shadow: inset 0 0 0 .75px rgb(255 255 255 / .5), inset 0 -2px 4px rgb(0 0 0 / .45); transition: scale .5s cubic-bezier(.2, .8, .2, 1); }
+.row.color button[aria-pressed=true]::after { scale: 1.3; }
+[data-light=day] .row.color button::after { background: var(--day); box-shadow: 0 0 0 .75px rgb(0 0 0 / .5), 1px 3px 4px rgb(0 0 0 / .22); }
+
+/* ---- not wide enough for one line: the words go under the thumb, the labels above them */
+@media (max-width: 860px) {
+  .words { left: var(--left); right: var(--right); bottom: calc(var(--foot) - 14px); translate: none; width: auto; --high: 54px; }
+  .row button { height: var(--high); }
+  .readout, .finish { bottom: calc(var(--foot) + 58px + var(--more, 0px)); }
+  .specimen { bottom: calc(var(--foot) + 112px + var(--more, 0px)); }
+  .stage { inset: calc(var(--top) + 4.6em) 12px calc(var(--foot) + 176px + var(--more, 0px)); }
+}
+@media (max-width: 860px) { .name .row { width: min(21em, 100vw - var(--left) - var(--right) - 3.6em); } }
+/* a phone: two lines of three */
+@media (max-width: 560px) {
+  :root { --more: 38px; }
+  .name { letter-spacing: .28em; }
+  .words { --high: 46px; }
+  .words::after { content: ""; position: absolute; inset: var(--high) 0 auto; height: 1px; background: currentColor; opacity: .4; transition: opacity .35s; }
+  .choosing .words::after { opacity: calc(var(--dim) * .5); }
+  .words .row { display: grid; grid-template-columns: 1fr 8px 1fr 8px 1fr; align-content: start; }
+  .row i:nth-of-type(3) { display: none; }
+  .row button:nth-of-type(3n+1)::before { left: 0; }
+  .row button:nth-of-type(3n)::before { right: 0; }
+  .words .row.color { grid-template-columns: repeat(5, 1fr); }
+  .row.color button::after { width: 19px; height: 19px; }
+}
+/* a short phone: the small cross stands between the labels */
+@media (max-width: 860px) and (max-height: 720px) {
+  .specimen { bottom: calc(var(--foot) + 56px + var(--more, 0px)); padding: 0; width: 46px; height: 48px; }
+  .specimen::before { top: 50%; translate: -50% -50%; width: 13px; height: 13px; }
+  .specimen span { opacity: 0; font-size: 1px; }
+  .stage { bottom: calc(var(--foot) + 112px + var(--more, 0px)); }
+}
+/* a low, wide window: only the corners and the words */
+@media (max-height: 520px) and (min-width: 480px) {
+  :root { --more: 0px; }
+  .words { left: 50%; right: auto; translate: -50%; width: min(43em, 100vw - var(--left) - var(--right)); --high: 44px; }
+  .words::after { content: none; }
+  .words .row { display: flex; }
+  .row i:nth-of-type(3) { display: block; }
+  .specimen { left: auto; right: var(--right); bottom: calc(var(--foot) + 40px); width: 48px; height: 44px; margin-right: -18px; padding: 0; translate: none; }
+  .specimen::before { top: 50%; translate: -50% -50%; width: 13px; height: 13px; }
+  .specimen span { opacity: 0; font-size: 1px; }
+  .readout, .finish { bottom: calc(var(--foot) - .45em); }
+  .stage { inset: 14px calc(var(--right) + 1.2em) 58px; }
+}
+@media (max-height: 520px) and (min-width: 480px) and (max-width: 800px) { .readout, .finish { display: none; } }
+
+/* a keyboard on the screen leaves little room: the drawing gets all of it */
+@media (max-width: 860px) and (max-height: 560px), (max-height: 280px) {
+  .typing :is(.words, .specimen, .readout, .finish) { display: none; }
+  .typing .stage { bottom: 14px; }
+}
+
+/* ---- the room changes, and the ink with it */
+.poster { transition: color .9s .1s; }
+html, body { transition: background-color .9s; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #sheet { animation: come .8s both; }
+  .poster > :not(.stage, .said) { animation: come .9s .15s both; }
+  .poster > .words { animation-delay: .45s; }
+  /* once the metal has set, a light runs over the words */
+  .set .row.main > * { animation: lit 1.4s backwards; }
+  .set .row.main > :nth-child(3) { animation-delay: .12s; } .set .row.main > :nth-child(5) { animation-delay: .24s; }
+  .set .row.main > :nth-child(7) { animation-delay: .36s; } .set .row.main > :nth-child(9) { animation-delay: .48s; } .set .row.main > :nth-child(11) { animation-delay: .6s; }
+}
+@keyframes come { from { opacity: 0; } }
+@keyframes lit { 0% { opacity: 1; } 35% { opacity: .25; } 60% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; } }
